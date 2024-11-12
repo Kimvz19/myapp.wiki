@@ -77,3 +77,17 @@ De API bestaat uit 14 Columns
 14)
 
 </details>
+
+### Dinsdag 12 november 2024
+
+<details>
+  <summary>Myapp koppelen aan Github desktop</summary>
+Op maandag kwam ik erachter dat ik mijn repo niet had gekoppeld aan het mapje waarin mijn code stond. Mijn doel was op deze te koppelen, dus dit ben ik gaan uitzoeken. 
+
+De stappen die ik heb uitgevoerd: 
+- Vorige project removen uit Github Desktop (dit heb ik wel eerst opgezocht, want wist niet dat dit moest + ik wilde geen gegevens kwijtraken, maar met remove raakte ik niks kwijt. 
+- In Github Desktop kan je een bestand openen, in bestanden kan je dan iets selecteren. Ik heb toen mijn Myapp geselecteerd, een repo aangemaakt
+- nieuwe repo aangemaakt, wiki aangevuld met informatie die ik al had geschreven, bestanden gepublished & mijn repo op public gezet!
+  
+</details>
+
