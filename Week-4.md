@@ -91,3 +91,10 @@ De stappen die ik heb uitgevoerd:
   
 </details>
 
+
+<details>
+  <summary>D3 radar chart toevoegen</summary>
+  
+</details>
+
+
