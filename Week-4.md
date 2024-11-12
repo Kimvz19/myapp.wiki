@@ -93,7 +93,18 @@ De stappen die ik heb uitgevoerd:
 
 <details>
   <summary>D3 radar chart toevoegen</summary>
-  
+ 
+Voor radar chart toevoegen, ben ik onderzoek gaan doen naar radar charts die worden aangeboden op D3. 
+In het begin van het onderzoek ben ik erachter gekomen dat een andere naam voor een radar chart = Spider chart. 
+Alleen mijn visuele was niet gericht op een radar chart met cirkels maar hier kwam ik wel op uit. 
+
+Misschien nog een punt om later te verbeteren!
+
+***
+Als eerst had ik een een spider chart gevonden in de D3 gallery > https://d3-graph-gallery.com/spider.html
+
+
+
 </details>
 
 
