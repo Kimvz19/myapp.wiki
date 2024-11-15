@@ -116,4 +116,6 @@ Het eerste wat mij opviel aan de radar chart was de grootte!
 
 </details>
 
-
+### Vrijdag 15 november 2024
+Deze les ben ik begonnen met het filteren. Het is mij gelukt om een code te schrijven die de states filters. 
+Mijn ultieme doel is om de gegevens in een radar chart te zetten. Ik wil dat mensen per state (in een time periode) (moet nog uitzoeken welke) (misschien kan ik later kiezen dat je deze 2 vergelijkt) Maar dat ze zelf filters kunnen toepassen en kunnen zien hoe dit de visualisatie verandert. 
