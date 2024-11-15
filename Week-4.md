@@ -119,3 +119,11 @@ Het eerste wat mij opviel aan de radar chart was de grootte!
 ### Vrijdag 15 november 2024
 Deze les ben ik begonnen met het filteren. Het is mij gelukt om een code te schrijven die de states filters. 
 Mijn ultieme doel is om de gegevens in een radar chart te zetten. Ik wil dat mensen per state (in een time periode) (moet nog uitzoeken welke) (misschien kan ik later kiezen dat je deze 2 vergelijkt) Maar dat ze zelf filters kunnen toepassen en kunnen zien hoe dit de visualisatie verandert. Ook wil ik werken met kleuren zodat dit voor zich spreekt. 
+
+Mijn plan na school was om wel echt een grote stap te zetten in mijn website zodat ik goed voorbereid zou zijn voor de evaluatie volgende week. 
+
+
+*** Vrijdag na school
+Als eerst ben ik mij gaan focussen op +page.svelte, ik heb geen voorkennis met svelte, dus hier wilde ik mij meer gaan verdiepen. 
+
+</details>
