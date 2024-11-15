@@ -122,8 +122,10 @@ Mijn ultieme doel is om de gegevens in een radar chart te zetten. Ik wil dat men
 
 Mijn plan na school was om wel echt een grote stap te zetten in mijn website zodat ik goed voorbereid zou zijn voor de evaluatie volgende week. 
 
-
+<details>
+  <summary> API linken & werkende maken </summary>
 *** Vrijdag na school
 Als eerst ben ik mij gaan focussen op +page.svelte, ik heb geen voorkennis met svelte, dus hier wilde ik mij meer gaan verdiepen. 
+</details>
 
 </details>
