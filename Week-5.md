@@ -18,8 +18,6 @@
   
 </details>
 <details>
-  <summary>Resultaten van de tests</summary>
-
   ### Task based
 1. bekijk de radar chart
 2. selecteer de tijd periode van jaar 2024 
