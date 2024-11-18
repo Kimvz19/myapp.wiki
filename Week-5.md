@@ -54,5 +54,7 @@
   
 </details>
 
-## Onderzoeksvraag bedenken
+### Onderzoeksvraag bedenken
+Voorbeeld opdracht : Wat voor svelte bestanden moet je hebben voor je website?
+
 
