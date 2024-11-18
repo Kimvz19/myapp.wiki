@@ -31,6 +31,7 @@
 6. Zijn er dingen die je zou toevoegen?
 7. Wat vind je van het gebruik van kleuren?
 8. Zou je iets aanpassen of veranderen aan de website?
+9. Verwijder nu 1 filter naar keuze en kijk wat er is veranderd
 
   ### Resultaten
   
