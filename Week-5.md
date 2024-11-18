@@ -25,3 +25,10 @@
 
   
 </details>
+<details>
+  <summary>Resultaten van de tests</summary>
+
+  ### Resultaat 1
+  ### Resultaat 2
+  
+</details>
