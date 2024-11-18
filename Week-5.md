@@ -36,3 +36,19 @@
   ### Resultaten
   
 </details>
+
+
+<details>
+  <summary>Peer review code</summary>
+
+  ### Resultaten
+  ### Feedback
+
+  Alle informatie over maandag kan je hier neerzetten. Dit kan in markdown-stijl, zoals **vetgedrukte tekst**, lijsten, en andere opmaak.
+
+  - Punt 1
+  - Punt 2
+  - Punt 3
+  
+</details>
+
