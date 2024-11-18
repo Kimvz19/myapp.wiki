@@ -1,4 +1,19 @@
 ### Maandag
+<details>
+  <summary>Mijn vooruitgang</summary>
+
+  ### in de les
+Deze les was vooral gericht op het voorbereiden voor morgen, de feedback momenten met je klasgenoten.
+Tijdens de les heb ik een Thinking aloud en task based opgesteld om morgen te kunnen uitvoeren. Daarnaast heb ik in de les ook een paar filter buttons gemaakt zodat ik deze na de les werkende kon gaan maken!
+
+
+   ### buiten de les 
+Thuis ben ik door gegaan met het werken aan mijn website. Aangezien ik de filter buttons heb toegevoegd, wilde ik deze werkende maken.
+In de les hoorde ik Danny praten over dat API fetchen een apart bestand moest zijn. Ik heb mijn api in een apart bestand staan, maar ik wilde kijken of het mogelijk was om deze in een svelte bestand te zetten. Uiteindelijk kwam ik erachten dat het niet handig is om een api in svelte te koppelen aan een js bestand dus dit heb ik uiteindelijk niet verder uitgevoerd want er kwamen veel error messages. 
+
+
+</details>
+
 #### User tests
 <details>
   <summary>Thinking aloud</summary>
