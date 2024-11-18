@@ -14,6 +14,14 @@
 
 
   ### Task based 
+1. bekijk de radar chart
+2. selecteer de tijd periode van jaar 2024 
+3. filter op gender, vrouw 
+4. filter op state Hawaii 
+5. Bekijk in de radar chart de gegevens, wat valt je op? Wat kun je aflezen van de chart?
+6. Zijn er dingen die je zou toevoegen?
+7. Wat vind je van het gebruik van kleuren?
+8. Zou je iets aanpassen of veranderen aan de website?
 
   
 </details>
