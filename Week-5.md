@@ -81,5 +81,10 @@ Dit ben ik gaan uitzoeken! Hoe verander ik de styling van mijn radar chart? En k
 ### Onderzoeksvraag
 Hoe leg je verschillende meetpunten verwerkt in de radar map over elkaar in verschillende kleuren?
 
+#### onderzoeksmethode 
+- beschrijven
 
+#### resultaten 
+#### conclusie
+#### reflectie
 
