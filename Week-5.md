@@ -28,7 +28,7 @@
 <details>
   <summary>Resultaten van de tests</summary>
 
-  ### Resultaat 1
-  ### Resultaat 2
+  ### Resultaat thinking aloud
+  ### Resultaat task based
   
 </details>
