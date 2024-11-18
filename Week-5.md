@@ -72,6 +72,13 @@ Na lang dingen proberen is het mij uiteindelijk gelukt om een overzicht te krijg
 </details>
 
 ### Onderzoeksvraag bedenken
-Voorbeeld opdracht : Wat voor svelte bestanden moet je hebben voor je website?
+De eerste vraag die bij mij naar boven kwam was: "waarom heb ik voor een radar chart gekozen?".
+Antwoord : De reden was dat ik verschillende meetpunten over elkaar heen kan zetten en de vlakken verschillende kleuren kan geven.
+
+Maar hoe geef ik de vlakken kleuren?
+Dit ben ik gaan uitzoeken! Hoe verander ik de styling van mijn radar chart? En kan ik verschillende radar chart op elkaar zetten met verschillende kleuren? 
+
+Hoofdvraag : Hoe verander ik de styling van mijn Radar chart?
+
 
 
