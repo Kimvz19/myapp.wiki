@@ -78,7 +78,7 @@ Antwoord : De reden was dat ik verschillende meetpunten over elkaar heen kan zet
 Maar hoe geef ik de vlakken kleuren?
 Dit ben ik gaan uitzoeken! Hoe verander ik de styling van mijn radar chart? En kan ik verschillende radar chart op elkaar zetten met verschillende kleuren? 
 
-### Hoofdvraag
+### Onderzoeksvraag
 Hoe leg ik verschillende meetpunten in de radar chart over elkaar in verschillende kleuren?
 
 
