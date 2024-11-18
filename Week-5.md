@@ -1,8 +1,8 @@
 ### Maandag
 <details>
-  <summary>User tests</summary>
+  <summary>Thinking aloud</summary>
 
-  ### Thinking aloud
+  ### Voorbereiding vragen
 1. lees de titel
 2. lees de subtitel 
 3. begrijp doormiddel van de titel & subtitel waar het over gaat?
@@ -19,8 +19,9 @@
 </details>
 
 <details>
+  <summary>Task based</summary>
 
-  ### Task based
+  ### Voorbereiding vragen
 1. bekijk de radar chart
 2. selecteer de tijd periode van jaar 2024 
 3. filter op gender, vrouw 
