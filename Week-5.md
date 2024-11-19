@@ -89,7 +89,16 @@ Hoe leg je verschillende meetpunten verwerkt in de radar map over elkaar in vers
 #### reflectie
 
 ### Dinsdag
-Mijn doel voor dinsdag
+Mijn doel voor dinsdag was om veel vragen te stellen aan Laura en om wat meer vooruitgang te boeken in mijn code. Ik heb veel uitgeprobeerd in mijn code maar de dingen die aan het uitproberen waren, waren niet met de juiste mindset.
+
+Ik stelde mijzelf de verkeerde vragen. Vandaag in de les heb ik een betere checklist gemaakt voor mijzelf over wat ik moet doen. Nu is het voor mij ook overzichtelijker wat ik van mezelf verwacht en waar ik specifieker op moet zoeken. 
+
+#### Vernieuwde stappenplan
+1) fetch lijst filteren tijdens ophalen op tijd (meest actuele tijd)
+2) filteren op leeftijd, is een subgroep > interval van 18 - 29 jaar
+3) Van de gefilterde lijst (leeftijd & tijd) states kunnen filteren met dropdown
+4) min en max in de chart over elkaar koppelen & kleuren hieraan verbinden > max = donker , min = licht
+
 
 <details>
   <summary>Fetch lijst filteren</summary>
