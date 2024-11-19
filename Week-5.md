@@ -59,7 +59,7 @@ Na lang dingen proberen is het mij uiteindelijk gelukt om een overzicht te krijg
   <summary>Peer review code</summary>
 
   ### Resultaten
- - Punt 1
+ - Punt 1 
   - Punt 2
   - Punt 3
 
