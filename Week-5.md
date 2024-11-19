@@ -89,8 +89,9 @@ Hoe leg je verschillende meetpunten verwerkt in de radar map over elkaar in vers
 #### reflectie
 
 ### Dinsdag
-details>
 Mijn doel voor dinsdag
+
+<details>
   <summary>Fetch lijst filteren</summary>
 
   ### Resultaten
