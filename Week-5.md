@@ -88,3 +88,20 @@ Hoe leg je verschillende meetpunten verwerkt in de radar map over elkaar in vers
 #### conclusie
 #### reflectie
 
+### Dinsdag
+details>
+Mijn doel voor dinsdag
+  <summary>Fetch lijst filteren</summary>
+
+  ### Resultaten
+ - Punt 1
+  - Punt 2
+  - Punt 3
+
+  ### Feedback
+ - Punt 1
+  - Punt 2
+  - Punt 3
+ 
+  
+</details>
