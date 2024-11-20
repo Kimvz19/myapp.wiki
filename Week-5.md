@@ -115,3 +115,5 @@ Ik stelde mijzelf de verkeerde vragen. Vandaag in de les heb ik een betere check
  
   
 </details>
+
+### Resultaten
