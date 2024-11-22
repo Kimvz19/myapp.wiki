@@ -124,8 +124,8 @@ De les stond in thema van het deployen van je website! Als eerst moeten wij een 
 
 Het lijstje:
 1) Vercel
-2)Netlify
-3)Github pages
-4)Render
-5)Heroku
-6)/aws.amazon
+2) Netlify
+3) Github pages
+4) Render
+5) Heroku
+6) aws.amazon
