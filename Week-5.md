@@ -117,3 +117,15 @@ Ik stelde mijzelf de verkeerde vragen. Vandaag in de les heb ik een betere check
 </details>
 
 ### Resultaten
+
+
+### Vrijdag
+De les stond in thema van het deployen van je website! Als eerst moeten wij een lijstje maken van deploy websites die gecombineerd gaan met Sveltekit.
+
+Het lijstje:
+1) Vercel
+2)Netlify
+3)Github pages
+4)Render
+5)Surge
+6)Cloudflare Pages
