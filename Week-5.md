@@ -127,5 +127,5 @@ Het lijstje:
 2)Netlify
 3)Github pages
 4)Render
-5)Surge
-6)Cloudflare Pages
+5)Heroku
+6)/aws.amazon
