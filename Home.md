@@ -1,5 +1,5 @@
-# welcome!
-Welcome to my Wiki for my minor Data visualization Tech!
+#datavisualisatie ontwerp van Kim van Zuilen
+Welkom bij mijn project voor de tech track van de minor Information design!
 
 <details>
   <summary>Klik hier om maandag informatie te tonen</summary>
