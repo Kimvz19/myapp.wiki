@@ -15,6 +15,8 @@ Ik begon mij ook echt zorgen te maken want ik was pas net begonnen met mijn proj
 Het werken met svelte, componenten en libraries, aan alles moest ik wennen. Maar ik begon alles steeds meer te begrijpen. 
 
 ### Vrijdag 08-11
+Vrijdag kon ik er niet bij zijn in de les want ik was toen ziek. Thuis heb ik wel de powerpoints doorgenomen en aantekeningen gemaakt om de stof te begrijpen. Ook van een andere powerpoint uit deze week heb ik een samenvatting gemaakt. Want het was mij echt niet allemaal even duidelijk! 
+
 <img width="500" alt="Scherm­afbeelding 2024-11-27 om 17 05 31" src="https://github.com/user-attachments/assets/8e3be1e5-8dc6-46c4-9708-3df7453e2ef0">
 
 <img width="500" alt="Scherm­afbeelding 2024-11-27 om 17 05 13" src="https://github.com/user-attachments/assets/2813f980-72b9-4801-b5eb-86c75e046906">
