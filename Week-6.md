@@ -9,7 +9,7 @@ De bron waaraan ik de offset optie heb gevonden : https://dev.socrata.com/foundr
 
 <img width="782" alt="Scherm­afbeelding 2024-11-27 om 19 56 22" src="https://github.com/user-attachments/assets/d610c0e2-6023-4236-953a-2850cbf2971c">
 
-
+In de component > Main > import ik de functie "fetchPosts" uit de library. 
 
 <img width="502" alt="Scherm­afbeelding 2024-11-27 om 19 53 01" src="https://github.com/user-attachments/assets/5ecb7096-8e94-43aa-9736-27221314fbdb">
 
