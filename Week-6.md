@@ -28,6 +28,8 @@ De bron : https://stackoverflow.com/questions/59231590/svelte-what-does-mean
 ***
 
 ### De state 
+Als eerst ben ik de code gaan schrijven in codepen. Ik merkte 
+
 ### De Index(persoon)
 
 ***
