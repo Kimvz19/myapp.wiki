@@ -15,3 +15,4 @@ Ik begon mij ook echt zorgen te maken want ik was pas net begonnen met mijn proj
 Het werken met svelte, componenten en libraries, aan alles moest ik wennen. Maar ik begon alles steeds meer te begrijpen. 
 
 ### Vrijdag 08-11
+
