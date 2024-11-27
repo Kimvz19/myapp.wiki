@@ -35,6 +35,14 @@ Als eerst ben ik de code gaan schrijven in codepen. Ik merkte dat als ik de code
 
 Daarna ben ik codepen alles gaan uitwerken. Ik heb voor ondersteuning soms wat gevraagd aan Chat.GPT om te kijken als ik ergens op vast liep. Verder heb ik zelf de code geschreven, want chat.gpt maakt gebruik van const en css styling in de html en dat is niet wat ik wil. Dus ik heb de code zelf herschreven en aangepast naar wat ik goed vond maar wel laten checken op fouten door chat. 
 
+Uiteindelijk heb ik besloten om de code van state en Time filter samen te voegen in 1 functie, want anders zou ik code dubbel moeten schrijven. 
+
+***
+
+### Samenvoegen van 2 filters 
+Het samenvoegen ging met veel errors, maar gelukkig is het gelukt! Dit heeft veel code gescheeld en hierdoor is de code ook efficienter.
+<img width="869" alt="Scherm­afbeelding 2024-11-27 om 22 14 10" src="https://github.com/user-attachments/assets/96a1da10-f8c6-47a0-bb2e-d02d09d988c2">
+
 ### De Index(persoon)
 
 ***
