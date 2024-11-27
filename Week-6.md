@@ -112,7 +112,13 @@ Bron chat.gpt : https://chatgpt.com/share/67479d0c-9468-8000-9442-50b1abcc9bfa
 ### kleuren + linear gradient + betekenissen 
 
 Bron linear gradient : https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient
-https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients & https://linku.nl/kleurenpsychologie/
+
+<img width="600" alt="Scherm­afbeelding 2024-11-27 om 23 34 51" src="https://github.com/user-attachments/assets/7268dca0-20b4-43b7-87d5-dbc3a118a2d1">
+
+<img width="429" alt="Scherm­afbeelding 2024-11-27 om 23 35 22" src="https://github.com/user-attachments/assets/56272e06-ec72-41d0-8471-a71047002934">
+
+
 
 ### kleur opacity
 ### Extra toevoegingen styling 
