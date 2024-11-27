@@ -7,5 +7,5 @@ Mijn data gaat over de indicatoren van anxiety en depression als gevolg van Covi
 Mijn onderzoek en proces heb ik bijgehouden per week. 
 Naast de huidige lessen en de ontwerpen van mijn website heb ik ook onderzoek gedaan naar mijn onderzoeksvraag!
 
-De onderzoeksvraag : Is het mogelijk om in een radar chart meerdere gegevens te overlappen? 
+**De onderzoeksvraag : Is het mogelijk om in een radar chart meerdere gegevens te overlappen? **``
 Dit onderzoek is ook verder vermeld in de design rationale. 
