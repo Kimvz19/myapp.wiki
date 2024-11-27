@@ -1,4 +1,5 @@
-## Maandag 14 oktober
+### Maandag 14 oktober
+In deze les heb 
 The question to solve : Which problem was solved by designing SVG?
 
 Questions to ask: 
