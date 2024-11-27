@@ -15,6 +15,10 @@ In de component > Main > import ik de functie "fetchPosts" uit de library.
 
 
 ### De Tijd_periode
+Ik heb eerst de functie van de tijd_periode los van alles uitgewerkt. Dit was namelijk de eerste functie die ik heb uitgewerkt. 
+
+
+
 ### De state 
 ### De Index(persoon)
 
