@@ -93,6 +93,11 @@ Ik heb van alles geprobeerd met de styling van de radar chart, omdat ik des tijd
 ***
 
 ### Axis punten binden aan results 
+Dit was een punt in mijn project waar ik het meeste tegen aanliep. Ik had mijn filtercode in een los component en mijn radar chart component los. De bedoeling was om de gefilterde arrays te importeren in de radarchart.svelte en deze te laten tekenen. Ik ben een week bezig geweest, misschien wel langer & de axis punten op de radar chart zouden deze geimporteerde data tekenen. Ik heb alles geprobeerd om het exporteren en importeren te laten werken, maar niks lukte!
+
+### Problemen met exporteren, importeren van data & deze te gebruiken voor de axis punten 
+
+
 
 
 ### kleuren + linear gradient + betekenissen 
