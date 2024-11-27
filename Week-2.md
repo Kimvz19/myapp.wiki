@@ -26,3 +26,5 @@ Op woensdag en donderdag ben ik gaan proberen met de API van https://data.cdc.go
 ***
 
 ### Vrijdag 25 oktober
+Vrijdag in de les van Danny ben ik gaan oefenen met modules. Ik had hier nog nooit van gehoord, dus ik ging er met een geen verwachtingen naartoe. In de les heb ik de opdrachten gemaakt en ben ik gaan oefen met het importen, fetchen & exporteren van de Data API. Niet alles ging vlekkeloos, maar aan het eind van de les wist ik wel wat ik moest doen en had ik de opdracht goed afgerond. 
+
