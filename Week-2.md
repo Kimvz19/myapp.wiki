@@ -21,6 +21,9 @@ Op woensdag en donderdag ben ik gaan proberen met de API van https://data.cdc.go
 <img width="558" alt="Scherm­afbeelding 2024-11-27 om 16 08 33" src="https://github.com/user-attachments/assets/3af4187a-813b-49ef-8195-4e5c1fea777e">
 <img width="1252" alt="Scherm­afbeelding 2024-11-27 om 16 08 49" src="https://github.com/user-attachments/assets/05f5ca88-a808-460c-8d7b-bfb8cdf33d58">
 
+## Concept project
+<img width="620" alt="Scherm­afbeelding 2024-11-27 om 16 20 10" src="https://github.com/user-attachments/assets/c168eab4-d80e-409f-893c-d74f27085290">
+
 
 
 ***
