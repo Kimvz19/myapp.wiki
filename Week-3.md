@@ -15,7 +15,9 @@ Ik begon mij ook echt zorgen te maken want ik was pas net begonnen met mijn proj
 Het werken met svelte, componenten en libraries, aan alles moest ik wennen. Maar ik begon alles steeds meer te begrijpen. 
 
 ### Vrijdag 08-11
-<img width="1157" alt="Scherm­afbeelding 2024-11-27 om 17 05 31" src="https://github.com/user-attachments/assets/8e3be1e5-8dc6-46c4-9708-3df7453e2ef0">
+<img width="500" alt="Scherm­afbeelding 2024-11-27 om 17 05 31" src="https://github.com/user-attachments/assets/8e3be1e5-8dc6-46c4-9708-3df7453e2ef0">
 
-<img width="735" alt="Scherm­afbeelding 2024-11-27 om 17 05 13" src="https://github.com/user-attachments/assets/2813f980-72b9-4801-b5eb-86c75e046906">
+<img width="500" alt="Scherm­afbeelding 2024-11-27 om 17 05 13" src="https://github.com/user-attachments/assets/2813f980-72b9-4801-b5eb-86c75e046906">
+<img width="586" alt="Scherm­afbeelding 2024-11-27 om 17 05 22" src="https://github.com/user-attachments/assets/6c7985a7-acfe-496d-80f0-ac1bbb525a65">
+
 
