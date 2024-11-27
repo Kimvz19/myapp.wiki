@@ -11,5 +11,6 @@ Readme handleiding bevat :
 - mijn doelen van het project
 - installatie (indien van toepassing) + gebruik
 - hoe gaat het project verder 
+- codestijl
 
 </details>
