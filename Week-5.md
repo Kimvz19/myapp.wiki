@@ -29,12 +29,11 @@ Na lang dingen proberen is het mij uiteindelijk gelukt om een overzicht te krijg
 6. Wat zou ik willen overbrengen met de radar chart & gebruik van de filters?
 7. Wat vind je van het gebruik van kleuren?
 8. Zou je iets aanpassen of veranderen aan de website?
-
-
-  ### Resultaten 
-
-  
 </details>
+
+  ### Resultaten code review
+<img width="400" alt="Scherm­afbeelding 2024-11-27 om 17 54 20" src="https://github.com/user-attachments/assets/a0831a64-1ca8-4e48-91b4-02dc4fcbf013">
+<img width="400" alt="Scherm­afbeelding 2024-11-27 om 17 54 01" src="https://github.com/user-attachments/assets/468a56e8-8f18-4838-b721-b8788582cdfe">
 
 <details>
   <summary>Task based</summary>
