@@ -46,7 +46,7 @@ Het samenvoegen ging met veel errors, maar gelukkig is het gelukt! Dit heeft vee
 
 
 ### De Index(persoon)
-Deze code heeft mij veel tijd gekost. Ik kon maar niet bedenken hoe ik in mijn gefilterde data een array kon selecteren. Maar na lang dingen proberen en zoeken naar hoe ik het moest aanvragen, had ik het gevonden! Werken met index. Daarnaast heeft chat wel geholpen met het schrijven van deze code. 
+Deze code heeft mij veel tijd gekost. Ik kon maar niet bedenken hoe ik in mijn gefilterde data een array kon selecteren. Maar na lang dingen proberen en zoeken naar hoe ik het moest aanvragen, had ik het gevonden! Werken met index. Daarnaast heeft chat wel geholpen met het schrijven van deze code. Ik heb de code die is gegeven wel verder aangepast naar mijn huidige code die ik al had, maar anders was ik er nooit opgekomen.
 
 Bron index : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf
 
