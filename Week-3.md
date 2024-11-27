@@ -12,5 +12,6 @@ Ik begon mij ook echt zorgen te maken want ik was pas net begonnen met mijn proj
 
 <img width="711" alt="Scherm­afbeelding 2024-11-15 om 12 04 45" src="https://github.com/user-attachments/assets/8301d6f0-ae28-497f-9906-c7080b679226">
 
+Het werken met svelte, componenten en libraries, aan alles moest ik wennen. Maar ik begon alles steeds meer te begrijpen. 
 
 ### Vrijdag 08-11
