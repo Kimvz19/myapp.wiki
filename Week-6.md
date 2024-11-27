@@ -8,10 +8,8 @@ Bron voor opstellen readme : https://www.reddit.com/r/webdev/comments/18sozpf/ho
 Readme handleiding bevat : 
 - Projecttitel
 - korte beschrijving van project
-- installatie instructies (indien van toepassing) + gebruik
-- Hoe kun je verder met dit project aan de slag
-- codestijl 
-- testen 
-licentie
+- mijn doelen van het project
+- installatie (indien van toepassing) + gebruik
+- hoe gaat het project verder 
 
 </details>
