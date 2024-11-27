@@ -93,9 +93,7 @@ Ik ben uiteindelijk in de codepen een nieuw pen gaan aanmaken, dat de gebruiker 
 * <img width="350" alt="Scherm­afbeelding 2024-11-27 om 18 11 10" src="https://github.com/user-attachments/assets/dca87c36-6752-496b-b960-7b655fe8b7eb">
 * <img width="550" alt="Scherm­afbeelding 2024-11-27 om 18 11 44" src="https://github.com/user-attachments/assets/4756b31f-4dce-408c-8c82-09ce1566a42c">
 
-4) min en max in de chart over elkaar koppelen & kleuren hieraan verbinden > max = donker , min = licht
-
-### Resultaten
+4) min en max in de chart over elkaar koppelen & kleuren hieraan verbinden > max = donker , min = licht : Dit is uiteindelijk NIET gelukt want de intervallen werden niet herkend op min en max waardoor deze manier werkte. Ik ben gaan kijken naar wat de uitkomsten waren van de resultaten, result1 en result2 > uitkomsten na filteren op tijd, state en personen. Ik laat de gebruiker zelf 2 personen kiezen uit nummers en dan worden deze gegevens weergeven in de radar chart. 
 
 
 ### Vrijdag 22-11
@@ -109,3 +107,11 @@ Het lijstje:
 5) Heroku
 6) aws.amazon
 7) Teamcity
+
+Ik heb mijn website gedeployed in Vercel. Deze stond op nummer 1 en werd aangeraden door Danny. In de les heb ik geprobeerd om het te laten werken, maar dit is niet gelukt. Ik heb om hulp gevraagd bij Danny en de reden dat het niet werkte, kwam omdat ik een adapter nodig had. Ook heb ik 2 node.js versies op mijn computer gedownload en om de pakketjes van Vercel te kunnen downloaden had ik versie 18 nodig maar ik had versie 10. dus dit moest anders worden! Danny heeft er uiteindelijk naar gekeken en toen is het gelukt!
+
+Het was wel even wennen aangezien ik nog nooit een website heb gedeployed. Ook wist ik niet dat ik nog steeds de dev versie kon bekijken waardoor ik vrijdag al mijn aanpassingen meteen had gepushed, hierdoor had ik veel kapot gemaakt in mijn code, waardoor ik veel code moest herstellen. 
+
+<img width="450" alt="Scherm­afbeelding 2024-11-27 om 18 19 45" src="https://github.com/user-attachments/assets/5c428ff5-9282-4872-b91f-2b74ddf00da5">
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 18 21 15" src="https://github.com/user-attachments/assets/8d5a5d59-124a-4b61-a966-c5822fc949bb">
+
