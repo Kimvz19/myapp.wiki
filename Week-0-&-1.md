@@ -15,8 +15,10 @@ Achteraf heb ik vaak terug gekeken naar de opdrachten om te zien hoe ik deze had
 
 ***
 #### Maandag 14 oktober
-Voor deze les heb ik een vraag gekregen die ik moest oplossen. 
+Tijdens deze les ben ik mijn github repo gaan opstellen, vscode en onderzoek te doen naar welke API dynamisch is en bruikbaar! Het zoeken van een API die dynamisch is, vond ik erg lastig. Er was zoveel keus en ik wilde het mezelf niet moeilijk maken, maar achteraf gezien heb ik toch een lastige API gekozen, oepsie!
 
+
+Voor deze les heb ik een vraag gekregen die ik moest oplossen. 
 The question to solve : Which problem was solved by designing SVG?
 
 Questions to ask: 
