@@ -96,6 +96,16 @@ Ik heb van alles geprobeerd met de styling van de radar chart, omdat ik des tijd
 Dit was een punt in mijn project waar ik het meeste tegen aanliep. Ik had mijn filtercode in een los component en mijn radar chart component los. De bedoeling was om de gefilterde arrays te importeren in de radarchart.svelte en deze te laten tekenen. Ik ben een week bezig geweest, misschien wel langer & de axis punten op de radar chart zouden deze geimporteerde data tekenen. Ik heb alles geprobeerd om het exporteren en importeren te laten werken, maar niks lukte!
 
 ### Problemen met exporteren, importeren van data & deze te gebruiken voor de axis punten 
+Wat heb ik gedaan om het op te lossen : 
+* online onderzoek naar importeren en exporteren : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export & https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import (heeft niet gewerkt)
+* Oefeningen van week 1 behandelde stof (heeft niet gewerkt)
+* Om hulp gevraagd aan Lorenzo (heeft niet gewerkt)
+* Meerdere keren aan Chat.GPT gevraagd (heeft niet gewerkt). Chat gaf meerdere opties voor import, je kunt gebruik maken van props of een store in library, heb alles uitgeprobeerd : https://chatgpt.com/share/67479a46-adec-8000-a133-26ad3265bbb5
+
+Uiteindelijk heb ik het in de les voorgelegd aan Laura en toen kwamen wij tot de volgende bevindingen:
+* Ik keek naar de verkeerde variabel, ik wilde SelectedPosts exporteren maar het moest Result1 en Result2 zijn.
+* Alles geprobeerd met Result1 en Result2, niks heeft gewerkt 
+* Tot de conclusie gekomen dat de 
 
 
 
