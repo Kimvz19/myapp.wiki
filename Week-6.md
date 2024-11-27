@@ -75,9 +75,11 @@ De linkjes heb ik vermeld bij de bronnen in de Readme!
 ***
 
 ### basis code 
-
-### De 
-***
+### Axis punten binden aan results 
+### kleuren + linear gradient + betekenissen 
+### kleur opacity
+### Extra toevoegingen styling 
+### Resultaat
 
 ### Woensdag 27-11
 <details>
