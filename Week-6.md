@@ -109,8 +109,11 @@ Uiteindelijk heb ik het in de les voorgelegd aan Laura en toen kwamen wij tot de
 
 Bron chat.gpt : https://chatgpt.com/share/67479d0c-9468-8000-9442-50b1abcc9bfa
 
-
 ### kleuren + linear gradient + betekenissen 
+
+Bron linear gradient : https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients
+
 ### kleur opacity
 ### Extra toevoegingen styling 
 ### Resultaat
