@@ -1,13 +1,7 @@
 ### Maandag
 <details>
-  <summary>Klik hier om maandag informatie te tonen</summary>
+  <summary>Readme installatie handleiding</summary>
 
-  ### Hier komt de informatie
-
-  Alle informatie over maandag kan je hier neerzetten. Dit kan in markdown-stijl, zoals **vetgedrukte tekst**, lijsten, en andere opmaak.
-
-  - Punt 1
-  - Punt 2
-  - Punt 3
+Bron voor opstellen readme : https://www.reddit.com/r/webdev/comments/18sozpf/how_do_you_write_your_readmemd_or_docs_for_your/?tl=nl&rdt=64925
   
 </details>
