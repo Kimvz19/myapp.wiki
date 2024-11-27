@@ -2,7 +2,9 @@
 Tijdens deze les is er besproken wat de eisen zijn voor het technisch onderzoek. 
 Het onderzoek moet een onderzoeksvraag bevatten, hypothese en een conclusie. 
 
-Ik ben in deze les een stappenplan gaan maken over hoe ik mijn onderzoek ga uitvoeren. In de eerste 3 weken heb ik veel geleerd over API linken, werken met filters, svelte, D3, data joins, scales, werken met axes & ticks.
+Ik ben in deze les een stappenplan gaan maken over hoe ik mijn onderzoek ga uitvoeren. In de eerste 3 weken heb ik veel geleerd over API linken, werken met filters, svelte, D3, data joins, scales, werken met axes & ticks. Maar nu is het echt tijd dat ik er druk onder ga zetten en dat ik echt moet beginnen om dingen te laten werken!
+## Stappenplan van aanpak 
+Ik ben al begonnen met het stappenplan, maar ik heb alle punten opgeschreven zodat het voor mij duidelijk was wat de volgende stap was!
 
 Het stappenplan:
 1) API gevonden, API begrijpen, API linken aan svelte (map)
