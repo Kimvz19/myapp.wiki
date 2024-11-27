@@ -1,4 +1,4 @@
-### Maandag 11 november
+### Maandag 11-11
 Tijdens deze les is er besproken wat de eisen zijn voor het technisch onderzoek. 
 Het onderzoek moet een onderzoeksvraag bevatten, hypothese en een conclusie. 
 
@@ -43,7 +43,6 @@ Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik 
 </details>
 
 
-
 <details>
   <summary>API begrijpen</summary>
 
@@ -77,7 +76,7 @@ De API bestaat uit 14 Columns
 
 </details>
 
-### Dinsdag 12 november 2024
+### Dinsdag 12-11
 
 <details>
   <summary>Myapp koppelen aan Github desktop</summary>
@@ -116,7 +115,7 @@ Het eerste wat mij opviel aan de radar chart was de grootte!
 
 </details>
 
-### Vrijdag 15 november 2024
+### Vrijdag 15-11
 Deze les ben ik begonnen met het filteren. Het is mij gelukt om een code te schrijven die de states filters. 
 Mijn ultieme doel is om de gegevens in een radar chart te zetten. Ik wil dat mensen per state (in een time periode) (moet nog uitzoeken welke) (misschien kan ik later kiezen dat je deze 2 vergelijkt) Maar dat ze zelf filters kunnen toepassen en kunnen zien hoe dit de visualisatie verandert. Ook wil ik werken met kleuren zodat dit voor zich spreekt. 
 
