@@ -81,6 +81,9 @@ Ik heb alles geprobeerd om eerst de punten met de maxValue = 1 te krijgen. Is ni
 
 Bron Chat.gpt code voor basis radar chart : https://chatgpt.com/share/67479563-e218-8000-8f8b-96dc05e6cc7c
 
+Ik heb van alles geprobeerd met de styling van de radar chart, omdat ik des tijds dacht dat ik de punten van de API er makkelijk in kon laden. Ik ben toen meteen doorgegaan naar de styling. Achteraf gezien heeft mij dit heel veel tijd gekost, want ik heb toen alles opnieuw moeten schrijven en moeten uitvogelen! Maar hier een paar voorbeelden van wat ik heb uitgeprobeerd! Ik begon bij alleen een cirkel met een blauw vlak tot en met de min en maximale waarde (alleen dit kon niet uitgevoerd worden met de API, anders was het wel heel cool geweest!!)
+
+<img width="300" alt="Scherm­afbeelding 2024-11-18 om 16 56 18" src="https://github.com/user-attachments/assets/7422ce4c-7e8d-4ef4-91d2-dc774c65b701">
 
 ### Axis punten binden aan results 
 ### kleuren + linear gradient + betekenissen 
