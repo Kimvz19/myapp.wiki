@@ -2,7 +2,7 @@
 In de eerste week van 07-10 tot 11-10 heb ik zelfstudie gedaan om mijn basiskennis van Javascript op te halen. Voor dit project heb ik blok Tech gedaan, maar destijds had ik vooral mijn aandacht gericht op de frontend, waardoor mijn kennis van Javascript eigenlijk heel klein was. 
 
 In week 0 heb ik alle opdrachten gemaakt:
-* exploring, foreach, objects en exploring-return
+* Exploring, foreach, objects en exploring-return
 
 In week 1 heb ik alle opdrachten gemaakt: 
 * ComplexObjects, Countries, CountriesMapFilterReduce, DataFetch, NamedExports, ObjectsMapFilter
