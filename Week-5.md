@@ -89,8 +89,8 @@ Ik stelde mijzelf de verkeerde vragen. Vandaag in de les heb ik een betere check
 Ik ben uiteindelijk in de codepen een nieuw pen gaan aanmaken, dat de gebruiker zelf kan typen welke state hij/zij wilt kiezen. Uiteindelijk ben ik meer knoppen gaan toevoegen! 
 
 > 
-<img width="300" alt="Scherm­afbeelding 2024-11-27 om 18 10 08" src="https://github.com/user-attachments/assets/95190932-b0c4-46f3-8ce6-f48613d5a321">
-<img width="300" alt="Scherm­afbeelding 2024-11-27 om 18 11 10" src="https://github.com/user-attachments/assets/dca87c36-6752-496b-b960-7b655fe8b7eb"> <img width="300" alt="Scherm­afbeelding 2024-11-27 om 18 11 44" src="https://github.com/user-attachments/assets/4756b31f-4dce-408c-8c82-09ce1566a42c">
+<img width="250" alt="Scherm­afbeelding 2024-11-27 om 18 10 08" src="https://github.com/user-attachments/assets/95190932-b0c4-46f3-8ce6-f48613d5a321">
+<img width="300" alt="Scherm­afbeelding 2024-11-27 om 18 11 10" src="https://github.com/user-attachments/assets/dca87c36-6752-496b-b960-7b655fe8b7eb"> <img width="350" alt="Scherm­afbeelding 2024-11-27 om 18 11 44" src="https://github.com/user-attachments/assets/4756b31f-4dce-408c-8c82-09ce1566a42c">
 
 4) min en max in de chart over elkaar koppelen & kleuren hieraan verbinden > max = donker , min = licht
 
