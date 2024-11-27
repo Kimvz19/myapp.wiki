@@ -6,6 +6,10 @@ De eerste dag na de herfstvakantie. Nog 3 weken en dat moet het project klaar zi
 ### Dinsdag 05-11
 ## De echte start van mijn project 
 Naast de huidige les met de opdrachten van D3 en de axis enzv ben ik begonnen met mijn project. Ik had alle opdrachten gedaan voor het project dus ik dacht dat ik het project begon met genoeg kennis. Ik kwam er al snel achter dat ik geen flauw idee had van waar ik moest beginnen. Ik wilde teveel in 1 keer terwijl de code niet zo werkte. 
+
+Ik begon mij ook echt zorgen te maken want ik was pas net begonnen met mijn project en sommige leerlingen uit de klas waren echt al heel ver! Dus besloot ik eventjes bij te spijkeren. 
+
+
 <img width="711" alt="Scherm­afbeelding 2024-11-15 om 12 04 45" src="https://github.com/user-attachments/assets/8301d6f0-ae28-497f-9906-c7080b679226">
 
 
