@@ -42,6 +42,8 @@ Uiteindelijk heb ik besloten om de code van state en Time filter samen te voegen
 ### Samenvoegen van 2 filters 
 Het samenvoegen ging met veel errors, maar gelukkig is het gelukt! Dit heeft veel code gescheeld en hierdoor is de code ook efficienter.
 
+<img width="744" alt="Scherm­afbeelding 2024-11-27 om 22 19 16" src="https://github.com/user-attachments/assets/b39b3dd9-b517-48b3-8520-89e6e7560515">
+
 
 ### De Index(persoon)
 
