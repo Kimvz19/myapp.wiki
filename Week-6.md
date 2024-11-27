@@ -17,6 +17,9 @@ In de component > Main > import ik de functie "fetchPosts" uit de library.
 ### De Tijd_periode
 Ik heb eerst de functie van de tijd_periode los van alles uitgewerkt. Dit was namelijk de eerste functie die ik heb uitgewerkt. 
 
+Oplossing voor het nieuwe updaten van gegevens > 
+De bron : https://stackoverflow.com/questions/59231590/svelte-what-does-mean
+
 
 
 ### De state 
