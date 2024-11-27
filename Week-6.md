@@ -2,7 +2,10 @@
 Voor de les van maandag had ik veel tijd gestopt in het verbeteren van mijn code in verband met het filteren. 
 
 ## Filteren in mijn code
-
+### Filteren in de URL 
+### Filteren met de Tijd 
+### Filteren met de state 
+### Filteren met de Index(persoon)
 
 ### Dinsdag 26-11
 ### Woensdag 27-11
