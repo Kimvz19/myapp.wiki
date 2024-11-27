@@ -1,6 +1,8 @@
 # Datavisualisatie ontwerp van Kim van Zuilen
 **Welkom bij mijn project voor de tech track van de minor Information design!**
 
+***
+
 In de afgelopen 6 weken heb ik een datavisualisatie ontwerp gewerkt! 
 Mijn data gaat over de indicatoren van anxiety en depression als gevolg van Covid-19.
 
