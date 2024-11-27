@@ -4,6 +4,9 @@
 De data die de API levert, maar er was een probleem! Er was teveel data. In de voorwaarden stond dat je een dataset moest gebruiken van minimaal 10.000 punten. Deze dataset had meer dan 167.000 punten en die konden niet allemaal ingeladen worden met de link, dus ik heb mijn opties nog open gehouden en ben door gaan zoeken. 
 <img width="1618" alt="Scherm­afbeelding 2024-11-27 om 15 59 12" src="https://github.com/user-attachments/assets/216a1760-2200-47f8-917f-13c74b2b9530">
 
+
+***
+
 ### Dinsdag 22 oktober
 ## oefenen met API fetchen
 Op dinsdag kwamen er 2 gastsprekers op bezoek. 1 van deze gastspreeksters had een datavisualisatie met als bron Api van Naturalis. Dit bracht mij op een idee om ook een onderwerp te kiezen met als bron Naturalis. Ik ben de website gaan bekijken op zoek naar een interessant onderwerp waar Naturalis veel data over heeft zodat ik genoeg elementen heb om mee te werken in verband met filters en zoek opdrachten. 
@@ -19,5 +22,7 @@ Op woensdag en donderdag ben ik gaan proberen met de API van https://data.cdc.go
 <img width="1252" alt="Scherm­afbeelding 2024-11-27 om 16 08 49" src="https://github.com/user-attachments/assets/05f5ca88-a808-460c-8d7b-bfb8cdf33d58">
 
 
+
+***
 
 ### Vrijdag 25 oktober
