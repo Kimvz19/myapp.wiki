@@ -120,17 +120,22 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients 
 
 <img width="600" alt="Scherm­afbeelding 2024-11-27 om 23 07 31" src="https://github.com/user-attachments/assets/02387178-79d9-4284-936a-f0da0105deeb">
 
-Dit is ook meteen de code die laat zien dat er 2 vlakken worden getekend in de radar chart met verschillende kleuren. 
+Dit is ook meteen de code die laat zien dat er 2 vlakken worden getekend in de radar chart met verschillende kleuren, maar dan kom je op het volgende punt. Je kunt de vlakken niet goed vergelijken, want je kunt de vlakken eronder niet zien. Dit kreeg ik ook als feedback van mijn moeder, niet erg gebruiksvriendelijk. 
 
-
+***
 
 ### kleur opacity
+
 ### Extra toevoegingen styling 
 ### Resultaat
 
 ### Woensdag 27-11
 Woensdag stond in het teken van de wiki en Readme gereedmaken. Ik heb in de weken mijn vooruitgang bijgehouden, maar de screenshots die ik heb genomen en de bronnen die ik had gebruikt, had ik nog niet goed genoteerd in de wiki zelf, wel los in mijn notities. 
 Ook heb ik de feedback punten van de code review verwerkt. Ik ben meer comments gaan toevoegen, meer gaan stylen in css en ik ben mijn code nog gebruiksvriendelijker gaan maken. 
+
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 23 44 07" src="https://github.com/user-attachments/assets/d9578788-abc9-43e5-8599-6d745b5a318e">
+
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 23 42 37" src="https://github.com/user-attachments/assets/308a94d0-b8dc-4dc6-a288-f0e16aee25ca">
 
 <details>
   <summary>Readme installatie handleiding</summary>
