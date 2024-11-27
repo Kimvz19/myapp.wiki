@@ -53,22 +53,7 @@ Na lang dingen proberen is het mij uiteindelijk gelukt om een overzicht te krijg
   
 </details>
 
-
-<details>
-  <summary>Peer review code</summary>
-
-  ### Resultaten
- - Punt 1 
-  - Punt 2
-  - Punt 3
-
-  ### Feedback
- - Punt 1
-  - Punt 2
-  - Punt 3
- 
-  
-</details>
+***
 
 ### Onderzoeksvraag bedenken
 De eerste vraag die bij mij naar boven kwam was: "waarom heb ik voor een radar chart gekozen?".
@@ -86,6 +71,9 @@ Hoe leg je verschillende meetpunten verwerkt in de radar map over elkaar in vers
 #### resultaten 
 #### conclusie
 #### reflectie
+
+
+***
 
 ### Dinsdag 19-11
 Mijn doel voor dinsdag was om veel vragen te stellen aan Laura en om wat meer vooruitgang te boeken in mijn code. Ik heb veel uitgeprobeerd in mijn code maar de dingen die aan het uitproberen waren, waren niet met de juiste mindset.
