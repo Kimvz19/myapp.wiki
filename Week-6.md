@@ -1,4 +1,4 @@
-### Maandag
+### Maandag 25-11
 <details>
   <summary>Readme installatie handleiding</summary>
 
@@ -14,3 +14,8 @@ Readme handleiding bevat :
 - codestijl
 
 </details>
+
+### Dinsdag 26-11
+### Woensdag 27-11
+### Donderdag 28-11
+### Vrijdag 29-11
