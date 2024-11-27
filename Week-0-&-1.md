@@ -1,6 +1,9 @@
 ### Prerequisites
 In de eerste week van 07-10 tot 11-10 heb ik zelfstudie gedaan om mijn basiskennis van Javascript op te halen. Voor dit project heb ik blok Tech gedaan, maar destijds had ik vooral mijn aandacht gericht op de frontend, waardoor mijn kennis van Javascript eigenlijk heel klein was. 
 
+***
+
+
 In week 0 heb ik alle opdrachten gemaakt:
 * Exploring, foreach, objects en exploring-return
 
@@ -10,9 +13,10 @@ In week 1 heb ik alle opdrachten gemaakt:
 Achteraf heb ik vaak terug gekeken naar de opdrachten om te zien hoe ik deze had uitgewerkt. Dit heeft zeker geholpen bij het verbreden van mijn skills! Zeker de opdrachten met DataFetch, NamedExports & CountriesMapFilterReduce kwamen zeker van pas.
 
 
+***
+#### Maandag 14 oktober
+Voor deze les heb ik een vraag gekregen die ik moest oplossen. 
 
-### Maandag 14 oktober
-In deze les heb 
 The question to solve : Which problem was solved by designing SVG?
 
 Questions to ask: 
