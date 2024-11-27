@@ -43,9 +43,14 @@ Antwoord op de hoofdvraag: Waarom SVG?
 
 -> resolution-independent, gebruiker kan de foto resizen zonder verlies van kwaliteit
 
-### onderzoek API 
+### Onderzoek API 
 Mijn plan was eerst om een API te zoeken met een interessant onderwerp, iets wat nog steeds actueel is. 
 Het eerste wat bij mij naar boven kwam, was COVID-19. Iedereen heeft het meegemaakt, iedereen wilde weten wat het was, hoe het was ontstaan en hoe het zo'n grote invloed heeft gehad. Ik ben toen opzoek gegaan naar gegevens hierover. 
 
 <img width="677" alt="Onderzoek met linkjes naar API's" src="https://github.com/user-attachments/assets/93ddc458-2dd4-47e4-8a1b-69655b7c359c">
+
+Nadat ik had besloten om iets met Covid-19 te doen, heb ik dit voorbeeld in de klas besproken en heeft Danny als advies gegeven dat alleen een API over Covid niet genoeg was. Ik ben toen verder gaan zoeken naar iets specifieks, want hij had ergens een punt. Covid is nu voorbij, maar wat heeft het achtergelaten? 
+
+Ik had precies die week een artikel gelezen over de nasleep van de gevolgen van COVID-19 op de gezondheid van mensen, maar ook op hun mentale gezondheid. En toen had ik mijn onderwerp: Gevolgen van COVID-19 op mensen. 
+
 
