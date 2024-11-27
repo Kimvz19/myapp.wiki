@@ -55,6 +55,7 @@ Ik had precies die week een artikel gelezen over de nasleep van de gevolgen van 
 
 <img width="945" alt="Scherm­afbeelding 2024-11-27 om 15 52 56" src="https://github.com/user-attachments/assets/64eb1935-0e50-4c51-9cfd-c8eafcf9ade3">
 
+### Dynamische API gevonden
 Het enigste wat lastig was, was dat de API Dynamisch moest zijn, dus mijn onderzoek ging door! 
 En toen kwam ik uit op een website uit Amerika, een covid Tracker die zich elke week update.
 
