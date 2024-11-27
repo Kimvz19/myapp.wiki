@@ -74,7 +74,14 @@ De linkjes heb ik vermeld bij de bronnen in de Readme!
 
 ***
 
-### basis code 
+### Basis code 
+De basis van de radar chart heb ik door mijn onderzoek naar de chart wel begrepen. Het is een svg met cirkels, je werkt met axis punten die values hebben, de values kun je zelf aanpassen. Ik dacht eerst dat de radar chart alleen punten aannam tussen de 0 en 1 en dat ik voor mijn resultaten van mijn gefilterde array een formule moest schrijven om deze punten te gebruiken. Na veel error, het niet herkennen van mijn data (de NAN errors, geven aan dat de value niet gelezen kan worden als nummers), ben ik erachter gekomen dat ik natuurlijk ook zelf de punten in de radar chart een waarde kan geven. 
+
+Ik heb alles geprobeerd om eerst de punten met de maxValue = 1 te krijgen. Is niet gelukt, ook chat kwam met de meest rare bevindingen. Maar na de juiste prompts te hebben gegeven, goed op te letten waar de fouten liggen bij chat, mijn code te hebben begrepen had ik mijn basis code vast staan. Wel zonder de werkende API. Als oefening om alles te laten werken, zorg ik ervoor dat ik een variabel heb aangemaakt die wel dezelfde structuur zou moeten hebben als mijn "echte" API zou geven .
+
+Bron Chat.gpt code voor basis radar chart : https://chatgpt.com/share/67479563-e218-8000-8f8b-96dc05e6cc7c
+
+
 ### Axis punten binden aan results 
 ### kleuren + linear gradient + betekenissen 
 ### kleur opacity
