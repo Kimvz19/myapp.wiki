@@ -90,8 +90,11 @@ Ik heb van alles geprobeerd met de styling van de radar chart, omdat ik des tijd
 <img width="300" alt="Scherm­afbeelding 2024-11-27 om 23 03 08" src="https://github.com/user-attachments/assets/82551a01-5481-4e9b-a3a1-ca504bae9d76">
 
 
+***
 
 ### Axis punten binden aan results 
+
+
 ### kleuren + linear gradient + betekenissen 
 ### kleur opacity
 ### Extra toevoegingen styling 
