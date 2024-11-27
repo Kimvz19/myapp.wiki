@@ -1,4 +1,4 @@
-# datavisualisatie ontwerp van Kim van Zuilen
+# Datavisualisatie ontwerp van Kim van Zuilen
 Welkom bij mijn project voor de tech track van de minor Information design!
 
 <details>
