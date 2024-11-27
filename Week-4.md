@@ -45,6 +45,8 @@ Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik 
   
 </details>
 
+<img width="892" alt="Scherm­afbeelding 2024-11-18 om 16 56 18" src="https://github.com/user-attachments/assets/6d327b78-141c-4861-b94b-369caed90a84">
+
 
 <details>
   <summary>API begrijpen</summary>
@@ -58,6 +60,9 @@ De stappen die ik heb uitgevoerd:
 - nieuwe repo aangemaakt, wiki aangevuld met informatie die ik al had geschreven, bestanden gepublished & mijn repo op public gezet!
   
 </details>
+
+
+
 
 
 <details>
