@@ -16,6 +16,7 @@ In de component > Main > import ik de functie "fetchPosts" uit de library.
 
 ### De Tijd_periode
 Ik heb eerst de functie van de tijd_periode los van alles uitgewerkt. Dit was namelijk de eerste functie die ik heb uitgewerkt. 
+<img width="680" alt="Scherm­afbeelding 2024-11-27 om 20 15 34" src="https://github.com/user-attachments/assets/4611b07d-8b65-4793-8937-aee851949f57">
 
 Oplossing voor het nieuwe updaten van gegevens > 
 De bron : https://stackoverflow.com/questions/59231590/svelte-what-does-mean
