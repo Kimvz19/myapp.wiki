@@ -53,4 +53,9 @@ Nadat ik had besloten om iets met Covid-19 te doen, heb ik dit voorbeeld in de k
 
 Ik had precies die week een artikel gelezen over de nasleep van de gevolgen van COVID-19 op de gezondheid van mensen, maar ook op hun mentale gezondheid. En toen had ik mijn onderwerp: Gevolgen van COVID-19 op mensen. 
 
+<img width="945" alt="Scherm­afbeelding 2024-11-27 om 15 52 56" src="https://github.com/user-attachments/assets/64eb1935-0e50-4c51-9cfd-c8eafcf9ade3">
 
+Het enigste wat lastig was, was dat de API Dynamisch moest zijn, dus mijn onderzoek ging door! 
+En toen kwam ik uit op een website uit Amerika, een covid Tracker die zich elke week update.
+
+<img width="622" alt="Scherm­afbeelding 2024-11-27 om 15 53 58" src="https://github.com/user-attachments/assets/1d3f3d32-9f07-4822-869e-2c7bf73285bb">
