@@ -4,6 +4,7 @@ De eerste dag na de herfstvakantie. Nog 3 weken en dat moet het project klaar zi
 <img width="1070" alt="Scherm­afbeelding 2024-11-27 om 16 51 20" src="https://github.com/user-attachments/assets/8970611e-03f0-4dba-a952-92a2c09846ad">
 
 ### Dinsdag 05-11
+## De echte start van mijn project 
 Naast de huidige les met de opdrachten van D3 en de axis enzv ben ik begonnen met mijn project. Ik had alle opdrachten gedaan voor het project dus ik dacht dat ik het project begon met genoeg kennis. Ik kwam er al snel achter dat ik geen flauw idee had van waar ik moest beginnen. Ik wilde teveel in 1 keer terwijl de code niet zo werkte. 
 <img width="711" alt="Scherm­afbeelding 2024-11-15 om 12 04 45" src="https://github.com/user-attachments/assets/8301d6f0-ae28-497f-9906-c7080b679226">
 
