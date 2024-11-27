@@ -46,9 +46,11 @@ Het samenvoegen ging met veel errors, maar gelukkig is het gelukt! Dit heeft vee
 
 
 ### De Index(persoon)
-Deze code heeft mij veel tijd gekost. Ik kon maar niet bedenken hoe ik in mijn gefilterde data een array kon selecteren. Maar na lang dingen proberen en zoeken naar hoe ik het moest aanvragen, had ik het gevonden! Werken met index. 
+Deze code heeft mij veel tijd gekost. Ik kon maar niet bedenken hoe ik in mijn gefilterde data een array kon selecteren. Maar na lang dingen proberen en zoeken naar hoe ik het moest aanvragen, had ik het gevonden! Werken met index. Daarnaast heeft chat wel geholpen met het schrijven van deze code. 
 
 Bron index : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf
+
+Bron Chat.gpt opstellen code : https://chatgpt.com/share/67478f19-6e84-8000-a1fc-3d480dbd1c15
 ***
 
 ### Dinsdag 26-11
