@@ -90,6 +90,8 @@ Mijn plan na school was om wel echt een grote stap te zetten in mijn website zod
   <summary> Vrijdag na school </summary>
 Als eerst ben ik mij gaan focussen op +page.svelte, ik heb geen voorkennis met svelte,
  dus hier wilde ik mij meer gaan verdiepen. 
+
+Ik
 </details>
 
 </details>
