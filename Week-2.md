@@ -13,6 +13,11 @@ Ik ben gaan kijken in de API wat allemaal beschikbaar was en ik kreeg geen leuke
 <img width="1063" alt="tryout naturalis Api aanroepen" src="https://github.com/user-attachments/assets/86711ac2-d36f-48ca-a08b-6f7f0b275875">
 
 ### Woensdag & donderdag
+Op woensdag en donderdag ben ik gaan proberen met de API van https://data.cdc.gov/NCHS/Indicators-of-Anxiety-or-Depression-Based-on-Repor/8pt5-q6wp/about_data. Dit ging alleen niet zoals ik wilde aangezien de data punten teveel waren. Uiteindelijk ben ik erachter gekomen door een artikel te lezen over het gebruik van een limit in je URL end-point. Dit heeft zeker geholpen en het was gelukt!
+
+<img width="558" alt="Scherm­afbeelding 2024-11-27 om 16 08 33" src="https://github.com/user-attachments/assets/3af4187a-813b-49ef-8195-4e5c1fea777e">
+<img width="1252" alt="Scherm­afbeelding 2024-11-27 om 16 08 49" src="https://github.com/user-attachments/assets/05f5ca88-a808-460c-8d7b-bfb8cdf33d58">
+
 
 
 ### Vrijdag 25 oktober
