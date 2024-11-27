@@ -1,15 +1,11 @@
 # Datavisualisatie ontwerp van Kim van Zuilen
 Welkom bij mijn project voor de tech track van de minor Information design!
 
-<details>
-  <summary>Klik hier om maandag informatie te tonen</summary>
+In de afgelopen 6 weken heb ik een datavisualisatie ontwerp gewerkt! 
+Mijn data gaat over de indicatoren van anxiety en depression als gevolg van Covid-19.
 
-  ### Hier komt de informatie
+Mijn onderzoek en proces heb ik bijgehouden per week. 
+Naast de huidige lessen en de ontwerpen van mijn website heb ik ook onderzoek gedaan naar mijn onderzoeksvraag!
 
-  Alle informatie over maandag kan je hier neerzetten. Dit kan in markdown-stijl, zoals **vetgedrukte tekst**, lijsten, en andere opmaak.
-
-  - Punt 1
-  - Punt 2
-  - Punt 3
-  
-</details>
+De onderzoeksvraag : Is het mogelijk om in een radar chart meerdere gegevens te overlappen? 
+Dit onderzoek is ook verder vermeld in de design rationale. 
