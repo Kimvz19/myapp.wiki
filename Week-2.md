@@ -9,6 +9,8 @@ Op dinsdag kwamen er 2 gastsprekers op bezoek. 1 van deze gastspreeksters had ee
 
 Ik ben gaan kijken in de API wat allemaal beschikbaar was en ik kreeg geen leuke ideeën. Ik heb toen de opdracht DataFetch gebruikt om de API van Naturalis werkende te krijgen. Ik heb nog nooit een API gefetcht dus ik vond het spannend om te doen. Ik heb de hele les geprobeerd om het voor mekaar te krijgen en het was gelukt! Maar ik had een dataset gekozen uit het voorbeeld en het was allemaal heel onduidelijk!
 
+<img width="1063" alt="tryout naturalis Api aanroepen" src="https://github.com/user-attachments/assets/86711ac2-d36f-48ca-a08b-6f7f0b275875">
+
 
 
 ## Woensdag & donderdag
