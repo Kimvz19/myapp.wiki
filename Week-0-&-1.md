@@ -42,3 +42,10 @@ Bevinden over SVG:
 Antwoord op de hoofdvraag: Waarom SVG? 
 
 -> resolution-independent, gebruiker kan de foto resizen zonder verlies van kwaliteit
+
+### onderzoek API 
+Mijn plan was eerst om een API te zoeken met een interessant onderwerp, iets wat nog steeds actueel is. 
+Het eerste wat bij mij naar boven kwam, was COVID-19. Iedereen heeft het meegemaakt, iedereen wilde weten wat het was, hoe het was ontstaan en hoe het zo'n grote invloed heeft gehad. Ik ben toen opzoek gegaan naar gegevens hierover. 
+
+<img width="677" alt="Onderzoek met linkjes naar API's" src="https://github.com/user-attachments/assets/93ddc458-2dd4-47e4-8a1b-69655b7c359c">
+
