@@ -28,7 +28,12 @@ De bron : https://stackoverflow.com/questions/59231590/svelte-what-does-mean
 ***
 
 ### De state 
-Als eerst ben ik de code gaan schrijven in codepen. Ik merkte 
+Als eerst ben ik de code gaan schrijven in codepen. Ik merkte dat als ik de code schreef in Vscode dat ik het vervelend vond als ik error kreeg in mijn console. Daarvoor heb ik gekozen voor Codepen. Ik ben gaan kijken naar de output van de API nadat de tijd was gefiltered, heb ik een voorbeeld dataAPIsetje gemaakt van 2 arrays zodat ik daarmee kon oefenen. 
+<img width="526" alt="Scherm­afbeelding 2024-11-27 om 22 08 25" src="https://github.com/user-attachments/assets/80786fd3-e2ec-4ff1-b973-dcdafdfa1339">
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 22 09 01" src="https://github.com/user-attachments/assets/8952e9fd-e405-4f1f-ae13-90319a9cd07d">
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 22 09 57" src="https://github.com/user-attachments/assets/10fa9029-99ef-466b-999e-49c37d4feeef">
+
+Daarna ben ik codepen alles gaan uitwerken. Ik heb voor ondersteuning soms wat gevraagd aan Chat.GPT om te kijken als ik ergens op vast liep. Verder heb ik zelf de code geschreven, want chat.gpt maakt gebruik van const en css styling in de html en dat is niet wat ik wil. Dus ik heb de code zelf herschreven en aangepast naar wat ik goed vond maar wel laten checken op fouten door chat. 
 
 ### De Index(persoon)
 
