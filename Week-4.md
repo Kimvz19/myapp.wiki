@@ -73,16 +73,11 @@ Misschien nog een punt om later te verbeteren!
 Als eerst had ik een een spider chart gevonden in de D3 gallery > https://d3-graph-gallery.com/spider.html
 Ik was van plan om de radar te gebruiken die werd aangeboden > https://gist.github.com/nbremer/21746a9668ffdf6d8242 > alleen toen ik de code kopieerde en in myApp had gezet, kwam ik erachter dat de code oud was. Ik heb geprobeerd om ChatGPT de code te laten herschrijven, maar dit werd voor mij heel onoverzichtelijk. 
 
-*** nieuwe poging
+*Nieuwe poging*
 Ik ben opnieuw begonnen. Ik heb ChatGPT een verzoek gestuurd op een radar chart van D3 op te stellen. Ik heb deze code gekopieerd, heb ervoor gezorgd dat alles goed was gelinkt, werd geïmporteerd zodat het zou werken en het is gelukt! Ik kreeg een mini radar chart te zien. 
 Maar de code? Begrijp ik het? En hoe kan ik het gaan aanpassen naar mijn verwachtingen?
 
-*** D3 radar chart aanpassingen 
-Het eerste wat mij opviel aan de radar chart was de grootte!
-
-
-
-
+Maar later kwam ik erachter dat opstelling van de Radar chart niet handig was met het inladen van code. Ik heb uiteindelijk deze code van de radar chart NIET gebruikt omdat het ook maar 1 vlak laat zien van gegevens en ik heb uiteindelijk belsoten om 2 gegevens van radar charts te laten overlappen. 
 </details>
 
 ### Vrijdag 15-11
