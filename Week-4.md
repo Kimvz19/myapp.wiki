@@ -50,40 +50,7 @@ Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik 
   <summary>API begrijpen</summary>
 
 ***
-De API bestaat uit 14 Columns
-1) indicator : (als er extra tijd is, onderzoek doen naar welke symptomen hieronder vallen)
-- Symptoms of Anxiety Disorder
-- Symptoms of Anxiety Disorder or Depressive Disorder
-- Symptoms of Depressive Disorder
-
-2) Group : 
-- by age
-- by sex
-- by education
-- by race/hispanic ethnicity 
-- by state
-- by national estimate
-
-3)
-4) 
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-
-</details>
-
-### Dinsdag 12-11
-
-<details>
-  <summary>Myapp koppelen aan Github desktop</summary>
-Op maandag kwam ik erachter dat ik mijn repo niet had gekoppeld aan het mapje waarin mijn code stond. Mijn doel was op deze te koppelen, dus dit ben ik gaan uitzoeken. 
+De API bestaat uit 14 Columns. Ik ben eerst alles bekeken. Welke filter opties zijn er? Wat kan ik laten zien? 
 
 De stappen die ik heb uitgevoerd: 
 - Vorige project removen uit Github Desktop (dit heb ik wel eerst opgezocht, want wist niet dat dit moest + ik wilde geen gegevens kwijtraken, maar met remove raakte ik niks kwijt. 
