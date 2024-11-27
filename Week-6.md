@@ -21,5 +21,6 @@ Readme handleiding bevat :
 - codestijl
 
 </details>
+
 ### Donderdag 28-11
 ### Vrijdag 29-11
