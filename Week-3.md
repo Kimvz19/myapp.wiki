@@ -11,5 +11,6 @@
   - Punt 3
   
 </details>
+
 ### Dinsdag 19-11
 ### Vrijdag 22-11
