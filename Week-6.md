@@ -68,7 +68,12 @@ Dinsdag ben ik mijn onderzoek naar de radar chart verder gaan uitvoeren. Ik had 
 * De kleur opacity verminderen van de vlakken
 * Punten toevoegen aan de meetpunten
 
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 22 41 57" src="https://github.com/user-attachments/assets/53227dbb-622d-4119-a7fe-367acec28ca9">
+
+***
+
 ### basis code 
+
 ### De 
 ***
 
