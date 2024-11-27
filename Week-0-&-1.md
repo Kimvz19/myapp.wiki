@@ -60,3 +60,11 @@ Het enigste wat lastig was, was dat de API Dynamisch moest zijn, dus mijn onderz
 En toen kwam ik uit op een website uit Amerika, een covid Tracker die zich elke week update.
 
 <img width="622" alt="Scherm­afbeelding 2024-11-27 om 15 53 58" src="https://github.com/user-attachments/assets/1d3f3d32-9f07-4822-869e-2c7bf73285bb">
+
+<img width="1579" alt="Scherm­afbeelding 2024-11-27 om 15 55 37" src="https://github.com/user-attachments/assets/74865380-3b37-4c56-9362-805dc577289f">
+
+Maar waar kan ik de API vinden naar deze data? Toen ben ik erachter gekomen waar de data werd opgehaald, maar deze data was niet beschikbaar. En na lang surfen ben ik uitgekomen op dit artikel, ook dynamisch, want elke periode wordt het ge-update!
+
+<img width="1593" alt="Scherm­afbeelding 2024-11-27 om 15 56 19" src="https://github.com/user-attachments/assets/efb71d47-47c9-4cdd-8fa4-53209de4dec6">
+
+
