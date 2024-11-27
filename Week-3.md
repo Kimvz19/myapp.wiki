@@ -1,4 +1,4 @@
-### Maandag 
+### Maandag 18-11
 <details>
   <summary>Klik hier om maandag informatie te tonen</summary>
 
@@ -11,3 +11,5 @@
   - Punt 3
   
 </details>
+### Dinsdag 19-11
+### Vrijdag 22-11
