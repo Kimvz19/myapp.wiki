@@ -60,6 +60,14 @@ Bron Chat.gpt opstellen code : https://chatgpt.com/share/67478f19-6e84-8000-a1fc
 Dinsdag ben ik mijn onderzoek naar de radar chart verder gaan uitvoeren. Ik had een radar chart code (basis), maar doordat ik mijn code kapot had gemaakt vrijdag (werken met vercel) ben ik opnieuw moeten beginnen met de chart. Dit was uiteindelijk de beste keuze geweest omdat ik er laten achter ben gekomen dat ik in plaats van alleen de code van de radar chart, deze uiteindelijk wist te koppelen aan een functie en de punten erin kon tekenen. 
 
 ## Radar Chart
+* Stappenplan voor radar chart
+* Onderzoek doen naar de basis van de radar chart
+* Axis punten verbinden aan de results van de gefilterde data uit de API
+* Onderzoek naar de kleur betekenissen van angst en depressie
+* Kleuren toevoegen aan de radar chart, liefst linear gradient
+* De kleur opacity verminderen van de vlakken
+* Punten toevoegen aan de meetpunten
+
 ### basis code 
 ### De 
 ***
