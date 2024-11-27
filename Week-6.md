@@ -21,6 +21,7 @@ Ik heb kennis gehaald uit de voorbeeld opdrachten uit de eerste 3 weken.
 <img width="680" alt="Scherm­afbeelding 2024-11-27 om 20 15 34" src="https://github.com/user-attachments/assets/4611b07d-8b65-4793-8937-aee851949f57">
 
 Oplossing voor het nieuwe updaten van gegevens > 
+<img width="330" alt="Scherm­afbeelding 2024-11-27 om 20 19 00" src="https://github.com/user-attachments/assets/fde4df2f-72a6-4cf3-922f-5126085e9593">
 De bron : https://stackoverflow.com/questions/59231590/svelte-what-does-mean
 
 
