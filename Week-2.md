@@ -1,6 +1,5 @@
 ### Maandag 21 oktober
-Onderzoek naar API Database 
-
+## Onderzoek naar API Database 
 [CDC Covid Data Tracker ](https://covid.cdc.gov/covid-data-tracker/#datatracker-home)
 
 Dit is mijn API dataset die ik wil gebruiken voor mijn onderzoek.
