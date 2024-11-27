@@ -3,8 +3,11 @@ Voor de les van maandag had ik veel tijd gestopt in het verbeteren van mijn code
 
 ## Filteren
 ### In de URL 
-<img width="500" alt="Scherm­afbeelding 2024-11-27 om 19 50 57" src="https://github.com/user-attachments/assets/34446251-fbfc-4f66-8e24-e4c10909fea3"> > Hierin zie je de code
+<img width="500" alt="Scherm­afbeelding 2024-11-27 om 19 50 57" src="https://github.com/user-attachments/assets/34446251-fbfc-4f66-8e24-e4c10909fea3"> In de URl van de API heb ik een limiet opgesteld van 1000. De offset selecteert de bladzijdes van de data. 
 
+De bron die heb gebruikt waaraan ik de offset optie heb gevonden : https://dev.socrata.com/foundry/data.cdc.gov/8pt5-q6wp 
+
+<img width="502" alt="Scherm­afbeelding 2024-11-27 om 19 53 01" src="https://github.com/user-attachments/assets/5ecb7096-8e94-43aa-9736-27221314fbdb">
 
 
 ### De Tijd_periode
