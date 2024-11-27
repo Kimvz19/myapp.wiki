@@ -105,7 +105,7 @@ Wat heb ik gedaan om het op te lossen :
 Uiteindelijk heb ik het in de les voorgelegd aan Laura en toen kwamen wij tot de volgende bevindingen:
 * Ik keek naar de verkeerde variabel, ik wilde SelectedPosts exporteren maar het moest Result1 en Result2 zijn.
 * Alles geprobeerd met Result1 en Result2, niks heeft gewerkt 
-* Tot de conclusie gekomen dat de 
+* Tot de conclusie gekomen dat de radar chart in hetzelfde component moet als de filters. 
 
 
 
