@@ -3,6 +3,10 @@ Voor de les van maandag had ik veel tijd gestopt in het verbeteren van mijn code
 
 ## Filteren
 ### In de URL 
+<img width="500" alt="Scherm­afbeelding 2024-11-27 om 19 50 57" src="https://github.com/user-attachments/assets/34446251-fbfc-4f66-8e24-e4c10909fea3">
+
+
+
 ### De Tijd_periode
 ### De state 
 ### De Index(persoon)
