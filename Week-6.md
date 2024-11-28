@@ -165,6 +165,16 @@ Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had vo
 <img width="1300" alt="Scherm­afbeelding 2024-11-28 om 13 34 02" src="https://github.com/user-attachments/assets/ccc48f3c-41dd-429f-888f-0435d9c45a23">
 
 
+***
+
+### Conclusie
+De conclusie van mijn onderzoek is dat het zeker mogelijk is om meerdere resultaten te overlappen in een radar chart. Ook is het zeker mogelijk om dit te verbinden aan kleuren, dit zou ik juist aanbevelen! Wel is het handig om te werken met opacity als punten dicht bij elkaar liggen zodat ze elkaar niet bedekken. In mijn geval heb ik een oplossing gevonden voor als de punten te dicht bij elkaar liggen;
+* opacity van de paths aanpasssen
+* Meetpunten toevoegen aan de paths (ook met de juiste kleuren) zodat het duidelijker is waar de meetpunten zich bevinden
+* waardes toevoegen aan de cirkels van de radar chart zodat deze ook meer inzichten geven aan de gegevens
+* meer chart levels toevoegen, meer informatie
+
+
 
 ### Woensdag 27-11
 Woensdag stond in het teken van de wiki en Readme gereedmaken. Ik heb in de weken mijn vooruitgang bijgehouden, maar de screenshots die ik heb genomen en de bronnen die ik had gebruikt, had ik nog niet goed genoteerd in de wiki zelf, wel los in mijn notities. 
