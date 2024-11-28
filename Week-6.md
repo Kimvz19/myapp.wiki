@@ -150,6 +150,8 @@ De extra dingen die ik heb toegevoegd:
 * Ik wilde ook dat de cirkels van de radar chart een waarde zouden hebben. Deze heb ik toegevoegd, het heet grid-label!
 <img width="532" alt="Scherm­afbeelding 2024-11-28 om 09 00 54" src="https://github.com/user-attachments/assets/88b15709-c7da-41ee-bd6b-8633c58aa383">
 
+* aanpassen aan de radar chart code, ik heb ervoor gezorgd dat de radar chart levels = 10; zijn inplaats van 5 want ik vond dit wat duidelijker met de waardes
+
 ***
 
 
