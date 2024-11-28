@@ -152,7 +152,7 @@ De extra dingen die ik heb toegevoegd:
 
 * aanpassen aan de radar chart code, ik heb ervoor gezorgd dat de radar chart levels = 10; zijn inplaats van 5 want ik vond dit wat duidelijker met de waardes
 
-<img width="935" alt="Scherm­afbeelding 2024-11-28 om 13 32 19" src="https://github.com/user-attachments/assets/f2f09672-4ddf-44a9-b4f6-48466e68c79a">
+<img width="600" alt="Scherm­afbeelding 2024-11-28 om 13 32 19" src="https://github.com/user-attachments/assets/f2f09672-4ddf-44a9-b4f6-48466e68c79a">
 ***
 
 
@@ -160,7 +160,7 @@ De extra dingen die ik heb toegevoegd:
 Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had voorgesteld. De gebruiker kan goed het verschil zien tussen persoon 1 en 2. De waardes van de punten ga ik met extra informatie nog meer uitleggen zodat dit extra duidelijk is. Maar ik ben zeker blij met het eind resultaat. Het heeft veel tijd en energie gekost, maar als het eenmaal is gelukt, is het echt super vet!
 
 
-<img width="935" alt="Scherm­afbeelding 2024-11-28 om 13 32 19" src="https://github.com/user-attachments/assets/f2f09672-4ddf-44a9-b4f6-48466e68c79a">
+<img width="600" alt="Scherm­afbeelding 2024-11-28 om 13 32 19" src="https://github.com/user-attachments/assets/f2f09672-4ddf-44a9-b4f6-48466e68c79a">
 
 <img width="1300" alt="Scherm­afbeelding 2024-11-28 om 13 34 02" src="https://github.com/user-attachments/assets/ccc48f3c-41dd-429f-888f-0435d9c45a23">
 
