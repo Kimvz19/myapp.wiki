@@ -193,9 +193,9 @@ Donderdag is de laatste dag. De laatste dag dat ik nog wat toevoegingen kan toep
 
 Na lang na te hebben gedacht heb ik uiteindelijk toch besloten om wat items toe te voegen aan mijn website. Ik moest nog de footer toevoegen en aangezien mijn API gegevens meegeeft van statistieken dacht ik dat het misschien wel handig was om de gebruiker extra te informeren over waar de punten voor staan.  In de footer heb ik dit toegevoegd 
 <img width="1156" alt="Scherm­afbeelding 2024-11-28 om 11 30 33" src="https://github.com/user-attachments/assets/2dd14e3f-70e5-463a-94c4-f40dda73e162">
-
-Om de gebruiker nog meer te ondersteunen heb ik nog iets extra's toegevoegd om goed het verschil te laten zien tussen persoon 1 en persoon 2
 <img width="200" alt="Scherm­afbeelding 2024-11-28 om 11 32 08" src="https://github.com/user-attachments/assets/9764f786-45f4-4343-a236-26f8dbf60978">
+
+Om de gebruiker nog meer te ondersteunen heb ik nog iets extra's toegevoegd om goed het verschil te laten zien tussen persoon 1 en persoon 2. Het is een legenda!
 
 
 
