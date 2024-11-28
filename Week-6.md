@@ -162,8 +162,8 @@ Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had vo
 
 <img width="935" alt="Scherm­afbeelding 2024-11-28 om 13 32 19" src="https://github.com/user-attachments/assets/f2f09672-4ddf-44a9-b4f6-48466e68c79a">
 
-<img width="1090" alt="Scherm­afbeelding 2024-11-28 om 09 02 20" src="https://github.com/user-attachments/assets/cc4928c0-1e69-4dab-a0fc-bc91207629c7">
-<img width="870" alt="Scherm­afbeelding 2024-11-28 om 09 03 45" src="https://github.com/user-attachments/assets/a796d521-5733-41ec-8ea2-8d55ba5cb1b3">
+<img width="1300" alt="Scherm­afbeelding 2024-11-28 om 13 34 02" src="https://github.com/user-attachments/assets/ccc48f3c-41dd-429f-888f-0435d9c45a23">
+
 
 
 ### Woensdag 27-11
