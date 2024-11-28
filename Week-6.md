@@ -164,7 +164,6 @@ Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had vo
 Woensdag stond in het teken van de wiki en Readme gereedmaken. Ik heb in de weken mijn vooruitgang bijgehouden, maar de screenshots die ik heb genomen en de bronnen die ik had gebruikt, had ik nog niet goed genoteerd in de wiki zelf, wel los in mijn notities. 
 Ook heb ik de feedback punten van de code review verwerkt. Ik ben meer comments gaan toevoegen, meer gaan stylen in css en ik ben mijn code nog gebruiksvriendelijker gaan maken. 
 
-
 <details>
   <summary>Readme installatie handleiding</summary>
 
