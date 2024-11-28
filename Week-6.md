@@ -198,6 +198,8 @@ Na lang na te hebben gedacht heb ik uiteindelijk toch besloten om wat items toe 
 Om de gebruiker nog meer te ondersteunen heb ik nog iets extra's toegevoegd om goed het verschil te laten zien tussen persoon 1 en persoon 2. Het is een legenda!
 
 
+Ook heb ik in de functie van het genereren van de D3 chart nog een optie toegevoegd dat er een melding in de html code staat dat de gebruiker gegevens moet invullen voordat hij/zij de radar chart ziet. Dit was een belangrijk feedbackpunt naar de gebruiker want anders stond het raar als er niks was weergegeven. 
+
 
 ### Vrijdag 29-11
 Vrijdag ben ik als eerste aan de beurt bij Laura. Om mij hierop te voorbereiden, moet ik mijn taken van donderdag allemaal afmaken. Het is de bedoeling vrijdag dat ik mijn code ga uitleggen, mijn werk laat zien en mijn onderzoek. Ik heb mijn onderzoek woensdag afgerond, mijn website ga ik donderdag finaliseren. 
