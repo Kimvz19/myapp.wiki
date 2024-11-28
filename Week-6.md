@@ -189,6 +189,8 @@ Donderdag is de laatste dag. De laatste dag dat ik nog wat toevoegingen kan toep
 * of het waren probeer componenten met oude code
 
 <img width="192" alt="Scherm­afbeelding 2024-11-28 om 09 13 14" src="https://github.com/user-attachments/assets/94943d8c-bb66-4c1b-95b4-01544b9eb6a0">
+<img width="194" alt="Scherm­afbeelding 2024-11-28 om 09 54 38" src="https://github.com/user-attachments/assets/4d0a1820-fa74-45e8-9744-1e76540eba47">
+
 
 ### Vrijdag 29-11
 Vrijdag ben ik als eerste aan de beurt bij Laura. Om mij hierop te voorbereiden, moet ik mijn taken van donderdag allemaal afmaken. Het is de bedoeling vrijdag dat ik mijn code ga uitleggen, mijn werk laat zien en mijn onderzoek. Ik heb mijn onderzoek woensdag afgerond, mijn website ga ik donderdag finaliseren. 
