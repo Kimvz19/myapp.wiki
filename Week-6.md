@@ -129,6 +129,10 @@ Voor opacity van de vlakken is er in de code bij paths
 <img width="527" alt="Scherm­afbeelding 2024-11-28 om 08 42 08" src="https://github.com/user-attachments/assets/8eb9a603-4f82-4f44-be62-d6e6baa5a402">
 <img width="267" alt="Scherm­afbeelding 2024-11-28 om 08 42 36" src="https://github.com/user-attachments/assets/14edcd87-c7c8-4207-af93-78f201b07a60">
 
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 23 44 07" src="https://github.com/user-attachments/assets/d9578788-abc9-43e5-8599-6d745b5a318e">
+
+<img width="550" alt="Scherm­afbeelding 2024-11-27 om 23 42 37" src="https://github.com/user-attachments/assets/308a94d0-b8dc-4dc6-a288-f0e16aee25ca">
+
 Voor opacity van de vlakken is er in de code bij paths heb ik .style("fill-opacity") die ervoor zorgt dat het vlak niet 100% zichtbaar is maar licht doorzichtig. Dit was een goede oplossing om de overlapte radar paths goed te kunnen zien, maar nog steeds vond ik het niet genoeg. Toen kwam ik met het idee om de punten van de radar chart te laten zien, want je ziet nu de vlakken maar ik vond de punten op de cirkels niet goed zichtbaar. Dit ben ik extra gaan toevoegen als styling. 
 
 ***
@@ -160,9 +164,6 @@ Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had vo
 Woensdag stond in het teken van de wiki en Readme gereedmaken. Ik heb in de weken mijn vooruitgang bijgehouden, maar de screenshots die ik heb genomen en de bronnen die ik had gebruikt, had ik nog niet goed genoteerd in de wiki zelf, wel los in mijn notities. 
 Ook heb ik de feedback punten van de code review verwerkt. Ik ben meer comments gaan toevoegen, meer gaan stylen in css en ik ben mijn code nog gebruiksvriendelijker gaan maken. 
 
-<img width="550" alt="Scherm­afbeelding 2024-11-27 om 23 44 07" src="https://github.com/user-attachments/assets/d9578788-abc9-43e5-8599-6d745b5a318e">
-
-<img width="550" alt="Scherm­afbeelding 2024-11-27 om 23 42 37" src="https://github.com/user-attachments/assets/308a94d0-b8dc-4dc6-a288-f0e16aee25ca">
 
 <details>
   <summary>Readme installatie handleiding</summary>
