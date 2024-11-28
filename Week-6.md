@@ -150,6 +150,11 @@ De extra dingen die ik heb toegevoegd:
 
 
 ### Resultaat
+Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had voorgesteld. De gebruiker kan goed het verschil zien tussen persoon 1 en 2. De waardes van de punten ga ik met extra informatie nog meer uitleggen zodat dit extra duidelijk is. Maar ik ben zeker blij met het eind resultaat. Het heeft veel tijd en energie gekost, maar als het eenmaal is gelukt, is het echt super vet!
+
+<img width="1090" alt="Scherm­afbeelding 2024-11-28 om 09 02 20" src="https://github.com/user-attachments/assets/cc4928c0-1e69-4dab-a0fc-bc91207629c7">
+<img width="870" alt="Scherm­afbeelding 2024-11-28 om 09 03 45" src="https://github.com/user-attachments/assets/a796d521-5733-41ec-8ea2-8d55ba5cb1b3">
+
 
 ### Woensdag 27-11
 Woensdag stond in het teken van de wiki en Readme gereedmaken. Ik heb in de weken mijn vooruitgang bijgehouden, maar de screenshots die ik heb genomen en de bronnen die ik had gebruikt, had ik nog niet goed genoteerd in de wiki zelf, wel los in mijn notities. 
