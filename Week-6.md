@@ -120,11 +120,16 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients 
 
 <img width="600" alt="Scherm­afbeelding 2024-11-27 om 23 07 31" src="https://github.com/user-attachments/assets/02387178-79d9-4284-936a-f0da0105deeb">
 
-Dit is ook meteen de code die laat zien dat er 2 vlakken worden getekend in de radar chart met verschillende kleuren, maar dan kom je op het volgende punt. Je kunt de vlakken niet goed vergelijken, want je kunt de vlakken eronder niet zien. Dit kreeg ik ook als feedback van mijn moeder, niet erg gebruiksvriendelijk. 
+Dit is ook meteen de code die laat zien dat er 2 vlakken worden getekend in de radar chart met verschillende kleuren, maar dan kom je op het volgende punt. Je kunt de vlakken niet goed vergelijken, want je kunt de vlakken eronder niet zien. Dit kreeg ik ook als feedback van mijn moeder, niet erg gebruiksvriendelijk dus dit heb ik aangepast! 
 
 ***
 
 ### kleur opacity
+Voor opacity van de vlakken is er in de code bij paths 
+<img width="527" alt="Scherm­afbeelding 2024-11-28 om 08 42 08" src="https://github.com/user-attachments/assets/8eb9a603-4f82-4f44-be62-d6e6baa5a402">
+<img width="267" alt="Scherm­afbeelding 2024-11-28 om 08 42 36" src="https://github.com/user-attachments/assets/14edcd87-c7c8-4207-af93-78f201b07a60">
+
+Voor opacity van de vlakken is er in de code bij paths heb ik .style("fill-opacity") die ervoor zorgt dat het vlak niet 100% zichtbaar is maar licht doorzichtig. Dit was een goede oplossing om de overlapte radar paths goed te kunnen zien, maar nog steeds vond ik het niet genoeg. Toen kwam ik met het idee om de punten van de radar chart te laten zien, want je ziet nu de vlakken maar ik vond de punten op de cirkels niet goed zichtbaar. Dit ben ik extra gaan toevoegen als styling. 
 
 ### Extra toevoegingen styling 
 ### Resultaat
