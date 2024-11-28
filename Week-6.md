@@ -164,11 +164,14 @@ Ik ben echt super blij met het eindresultaat. Het is precies zoals ik mij had vo
 Woensdag stond in het teken van de wiki en Readme gereedmaken. Ik heb in de weken mijn vooruitgang bijgehouden, maar de screenshots die ik heb genomen en de bronnen die ik had gebruikt, had ik nog niet goed genoteerd in de wiki zelf, wel los in mijn notities. 
 Ook heb ik de feedback punten van de code review verwerkt. Ik ben meer comments gaan toevoegen, meer gaan stylen in css en ik ben mijn code nog gebruiksvriendelijker gaan maken. 
 
+<img width="1251" alt="Scherm­afbeelding 2024-11-28 om 09 11 23" src="https://github.com/user-attachments/assets/d4d1fe7b-bc12-41d4-98d5-2cf21721803c">
+
 <details>
   <summary>Readme installatie handleiding</summary>
 
 #### Readme handleiding
 Bron voor opstellen readme : https://www.reddit.com/r/webdev/comments/18sozpf/how_do_you_write_your_readmemd_or_docs_for_your/?tl=nl&rdt=64925
+
 
 Readme handleiding bevat : 
 - Projecttitel
@@ -181,4 +184,11 @@ Readme handleiding bevat :
 </details>
 
 ### Donderdag 28-11
+Donderdag is de laatste dag. De laatste dag dat ik nog wat toevoegingen kan toepassen. Ik ga ook vandaag mijn mapje opschonen. Ik heb namelijk een paar componenten in mijn code staan die niet actief zijn omdat:
+* Of ik heb de componenten samengevoegd
+* of het waren probeer componenten met oude code
+
+<img width="192" alt="Scherm­afbeelding 2024-11-28 om 09 13 14" src="https://github.com/user-attachments/assets/94943d8c-bb66-4c1b-95b4-01544b9eb6a0">
+
 ### Vrijdag 29-11
+Vrijdag ben ik als eerste aan de beurt bij Laura. Om mij hierop te voorbereiden, moet ik mijn taken van donderdag allemaal afmaken. Het is de bedoeling vrijdag dat ik mijn code ga uitleggen, mijn werk laat zien en mijn onderzoek. Ik heb mijn onderzoek woensdag afgerond, mijn website ga ik donderdag finaliseren. 
