@@ -143,6 +143,9 @@ De extra dingen die ik heb toegevoegd:
 
 <img width="505" alt="Scherm­afbeelding 2024-11-28 om 08 53 10" src="https://github.com/user-attachments/assets/59d234f8-cb4a-492b-8e02-fd0868e4e13e">
 
+* Ik wilde ook dat de cirkels van de radar chart een waarde zouden hebben. Deze heb ik toegevoegd, het heet grid-label!
+<img width="532" alt="Scherm­afbeelding 2024-11-28 om 09 00 54" src="https://github.com/user-attachments/assets/88b15709-c7da-41ee-bd6b-8633c58aa383">
+
 ***
 
 
