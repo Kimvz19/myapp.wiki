@@ -65,6 +65,9 @@ Dit ben ik gaan uitzoeken! Hoe verander ik de styling van mijn radar chart? En k
 ### Onderzoeksvraag
 Hoe leg je verschillende meetpunten verwerkt in de radar map over elkaar in verschillende kleuren?
 
+### Hypothese 
+Ik denk dat je iets moet toevoegen in de code om de verschillende meetpunten te krijgen, maar of dat juist is in de huidige code van de basis radar chart of dat je extra code moet toevoegen weet ik niet. Met de kleuren denk ik dat je dat wel in de huidige basis code moet veranderen.
+
 #### Onderzoeksmethode 
 1) Onderzoek doen naar de basis van de radar chart
 2) Axis punten verbinden aan de results van de gefilterde data uit de API 
