@@ -131,7 +131,13 @@ Voor opacity van de vlakken is er in de code bij paths
 
 Voor opacity van de vlakken is er in de code bij paths heb ik .style("fill-opacity") die ervoor zorgt dat het vlak niet 100% zichtbaar is maar licht doorzichtig. Dit was een goede oplossing om de overlapte radar paths goed te kunnen zien, maar nog steeds vond ik het niet genoeg. Toen kwam ik met het idee om de punten van de radar chart te laten zien, want je ziet nu de vlakken maar ik vond de punten op de cirkels niet goed zichtbaar. Dit ben ik extra gaan toevoegen als styling. 
 
+***
+
 ### Extra toevoegingen styling 
+De extra dingen die ik heb toegevoegd: 
+* automatische maxValue, deze code kijkt naar value en zorgt ervoor dat de code niet over de radarChart heen valt, want dit gebeurde wel. Deze code heeft het opgelost! 
+<img width="516" alt="Scherm­afbeelding 2024-11-28 om 08 47 09" src="https://github.com/user-attachments/assets/6df0fba2-5d2d-411f-a996-c3487598bac7">
+* 
 ### Resultaat
 
 ### Woensdag 27-11
