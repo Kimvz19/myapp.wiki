@@ -200,6 +200,8 @@ Om de gebruiker nog meer te ondersteunen heb ik nog iets extra's toegevoegd om g
 
 Ook heb ik in de functie van het genereren van de D3 chart nog een optie toegevoegd dat er een melding in de html code staat dat de gebruiker gegevens moet invullen voordat hij/zij de radar chart ziet. Dit was een belangrijk feedbackpunt naar de gebruiker want anders stond het raar als er niks was weergegeven. 
 
+<img width="700" alt="Scherm­afbeelding 2024-11-28 om 11 33 17" src="https://github.com/user-attachments/assets/8d903cf2-4da7-412a-9954-d91a6cf1ebe9">
+
 
 ### Vrijdag 29-11
 Vrijdag ben ik als eerste aan de beurt bij Laura. Om mij hierop te voorbereiden, moet ik mijn taken van donderdag allemaal afmaken. Het is de bedoeling vrijdag dat ik mijn code ga uitleggen, mijn werk laat zien en mijn onderzoek. Ik heb mijn onderzoek woensdag afgerond, mijn website ga ik donderdag finaliseren. 
