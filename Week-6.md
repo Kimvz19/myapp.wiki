@@ -191,6 +191,13 @@ Donderdag is de laatste dag. De laatste dag dat ik nog wat toevoegingen kan toep
 <img width="192" alt="Scherm­afbeelding 2024-11-28 om 09 13 14" src="https://github.com/user-attachments/assets/94943d8c-bb66-4c1b-95b4-01544b9eb6a0">
 <img width="194" alt="Scherm­afbeelding 2024-11-28 om 09 54 38" src="https://github.com/user-attachments/assets/4d0a1820-fa74-45e8-9744-1e76540eba47">
 
+Na lang na te hebben gedacht heb ik uiteindelijk toch besloten om wat items toe te voegen aan mijn website. Ik moest nog de footer toevoegen en aangezien mijn API gegevens meegeeft van statistieken dacht ik dat het misschien wel handig was om de gebruiker extra te informeren over waar de punten voor staan.  In de footer heb ik dit toegevoegd 
+<img width="1156" alt="Scherm­afbeelding 2024-11-28 om 11 30 33" src="https://github.com/user-attachments/assets/2dd14e3f-70e5-463a-94c4-f40dda73e162">
+
+Om de gebruiker nog meer te ondersteunen heb ik nog iets extra's toegevoegd om goed het verschil te laten zien tussen persoon 1 en persoon 2
+
+
 
 ### Vrijdag 29-11
 Vrijdag ben ik als eerste aan de beurt bij Laura. Om mij hierop te voorbereiden, moet ik mijn taken van donderdag allemaal afmaken. Het is de bedoeling vrijdag dat ik mijn code ga uitleggen, mijn werk laat zien en mijn onderzoek. Ik heb mijn onderzoek woensdag afgerond, mijn website ga ik donderdag finaliseren. 
+
