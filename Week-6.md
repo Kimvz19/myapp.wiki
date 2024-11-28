@@ -136,8 +136,16 @@ Voor opacity van de vlakken is er in de code bij paths heb ik .style("fill-opaci
 ### Extra toevoegingen styling 
 De extra dingen die ik heb toegevoegd: 
 * automatische maxValue, deze code kijkt naar value en zorgt ervoor dat de code niet over de radarChart heen valt, want dit gebeurde wel. Deze code heeft het opgelost! 
+
 <img width="516" alt="Scherm­afbeelding 2024-11-28 om 08 47 09" src="https://github.com/user-attachments/assets/6df0fba2-5d2d-411f-a996-c3487598bac7">
-* 
+
+* Voor elk meetpunt op de radar chart komt er een cirkel zodat het meetpunt beter zichtbaar is. Dit is zowel voor data1 en data2 met dezelfde kleur keuzes.
+
+<img width="505" alt="Scherm­afbeelding 2024-11-28 om 08 53 10" src="https://github.com/user-attachments/assets/59d234f8-cb4a-492b-8e02-fd0868e4e13e">
+
+***
+
+
 ### Resultaat
 
 ### Woensdag 27-11
